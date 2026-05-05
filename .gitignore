@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+myenv/
+venv/
+
+# Env file
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploads (your PDFs)
+uploads/
+
+# HuggingFace cache
+.cache/
